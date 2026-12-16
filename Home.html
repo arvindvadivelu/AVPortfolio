@@ -3406,6 +3406,33 @@
     .entry[data-astro-cid-wbvzyo52]:hover .entry-name > span {
       transform: translateX(.375rem);
     }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgba(128, 128, 128, .35);
+      border-radius: 999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(128, 128, 128, .55);
+    }
+
+    .shot[data-astro-cid-yomri3cc] img[data-astro-cid-yomri3cc],
+    .honor-img {
+      transition: transform .6s var(--ease-out), box-shadow .4s var(--ease-out);
+    }
+
+    .shot[data-astro-cid-yomri3cc]:hover img[data-astro-cid-yomri3cc],
+    .cell:hover .honor-img {
+      transform: scale(1.02);
+    }
   </style>
 </head>
 
