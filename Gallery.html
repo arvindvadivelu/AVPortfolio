@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gallery — Arvind Vadivelu</title>
+  <meta name="description" content="Selected project films, interfaces, and visual builds by Arvind Vadivelu.">
+  <link rel="icon" href="./assests/Portfolio Title icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --paper: #f2f2f2;
+      --paper-ink: #0a0a0a;
+      --paper-muted: #5c5c5c;
+      --text: #ededed;
+      --muted: #86868b;
+      --line-light: rgba(10, 10, 10, .1);
+      --line-dark: rgba(255, 255, 255, .09);
+      --pad: clamp(1.25rem, 4vw, 3.5rem);
+      --ease: cubic-bezier(.22, 1, .36, 1);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+
+    .wrap { width: 100%; max-width: 1600px; margin-inline: auto; padding-inline: var(--pad); }
+
+    /* Light Paper Header & Intro */
+    .paper-band { background: var(--paper); color: var(--paper-ink); }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 4.5rem;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .brand { font-size: .9375rem; font-weight: 600; letter-spacing: -.02em; }
+
+    .nav { display: flex; gap: 1.75rem; font-size: .875rem; color: var(--paper-muted); }
+    .nav a { transition: color .2s var(--ease); }
+    .nav a:hover, .nav a.active { color: var(--paper-ink); }
+
+    .hero {
+      padding-block: clamp(3.5rem, 8vw, 6.5rem) clamp(2rem, 4vw, 3rem);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 7vw, 6rem);
+      font-weight: 500;
+      line-height: .92;
+      letter-spacing: -.055em;
+    }
+
+    .hero-sub {
+      margin: 0;
+      max-width: 32ch;
+      color: var(--paper-muted);
+      font-size: 1rem;
+      line-height: 1.45;
+    }
+
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-block: 1.25rem 2rem;
+      border-top: 1px solid var(--line-light);
+    }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+
+    .filter-btn {
+      position: relative;
+      cursor: pointer;
+      border: 0;
+      background: none;
+      padding: .35rem 0;
+      font-family: inherit;
+      font-size: .875rem;
+      font-weight: 500;
+      color: var(--paper-muted);
+      transition: color .2s var(--ease);
+    }
+
+    .filter-btn::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--paper-ink);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .3s var(--ease);
+    }
+
+    .filter-btn:hover, .filter-btn.is-active { color: var(--paper-ink); }
+    .filter-btn.is-active::after { transform: scaleX(1); }
+
+    .count-label { font-size: .8125rem; color: var(--paper-muted); font-variant-numeric: tabular-nums; }
+
+    /* Dark Cinema Gallery */
+    .dark-band { background: var(--bg); color: var(--text); padding-block: clamp(3.5rem, 7vw, 6rem); }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: clamp(2.5rem, 5vw, 4rem) clamp(1.25rem, 2.5vw, 2rem);
+    }
+
+    .item {
+      grid-column: span 6;
+      display: flex;
+      flex-direction: column;
+      gap: .85rem;
+    }
+
+    .item.is-featured { grid-column: 1 / -1; }
+    .item[hidden] { display: none; }
+
+    @media (width <= 768px) { .item { grid-column: 1 / -1; } }
+
+    .frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #141414;
+      border: 1px solid var(--line-dark);
+      aspect-ratio: 16 / 10;
+      cursor: pointer;
+    }
+
+    .item.is-featured .frame { aspect-ratio: 21 / 9; }
+    @media (width <= 768px) { .item.is-featured .frame { aspect-ratio: 16 / 10; } }
+
+    .frame img, .frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .75s var(--ease);
+    }
+
+    .frame:hover img, .frame:hover video { transform: scale(1.03); }
+
+    .meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: .15rem;
+    }
+
+    .meta-title { margin: 0; font-size: 1.0625rem; font-weight: 500; letter-spacing: -.015em; }
+    .meta-sub { color: var(--muted); font-size: .875rem; margin-left: .5rem; font-weight: 400; }
+    .meta-link { font-size: .8125rem; color: var(--muted); transition: color .2s var(--ease); white-space: nowrap; }
+    .meta-link:hover { color: var(--text); }
+
+    /* Light Paper Footer */
+    .foot {
+      padding-block: clamp(3rem, 6vw, 5rem);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .foot-title { margin: 0; font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 500; letter-spacing: -.03em; }
+    .foot-mail { font-size: clamp(1.125rem, 2vw, 1.5rem); font-weight: 500; text-decoration: underline; text-underline-offset: .2em; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      background: rgba(5, 5, 5, .94);
+      backdrop-filter: blur(20px);
+    }
+
+    .lightbox[hidden] { display: none; }
+    .lb-box { position: relative; max-width: min(1200px, 92vw); max-height: 86vh; }
+    .lb-box img, .lb-box video { max-width: 100%; max-height: 82vh; border-radius: 14px; display: block; border: 1px solid var(--line-dark); }
+    .lb-close { position: absolute; top: -2.75rem; right: 0; cursor: pointer; background: none; border: 0; color: var(--muted); font-family: inherit; font-size: .875rem; }
+    .lb-close:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="paper-band">
+    <header class="wrap topbar">
+      <a class="brand" href="./Home.html">Arvind Vadivelu</a>
+      <nav class="nav" aria-label="Main">
+        <a href="./Home.html">Home</a>
+        <a class="active" href="./Gallery.html">Gallery</a>
+        <a href="https://github.com/Arvindvadivelu" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/arvindvadivelu" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </header>
+
+    <section class="wrap hero">
+      <h1>Visual Archive</h1>
+      <p class="hero-sub">Launch films, UI thumbnails, and interactive builds across FarmIQ, CarScrubz, and BMW M3 CS.</p>
+    </section>
+
+    <div class="wrap filter-bar">
+      <div class="filters" role="tablist" aria-label="Filter gallery">
+        <button class="filter-btn is-active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="video" type="button">Videos</button>
+        <button class="filter-btn" data-filter="thumbnail" type="button">Thumbnails</button>
+        <button class="filter-btn" data-filter="farmiq" type="button">FarmIQ</button>
+        <button class="filter-btn" data-filter="carscrubz" type="button">CarScrubz</button>
+        <button class="filter-btn" data-filter="bmw" type="button">BMW M3 CS</button>
+      </div>
+      <span class="count-label" id="count-label">9 works</span>
+    </div>
+  </div>
+
+  <main class="dark-band">
+    <section class="wrap gallery" id="gallery">
+      <article class="item is-featured" data-type="video" data-project="bmw">
+        <div class="frame" data-lb="video" data-src="./Project/BMW/VIDEO.mp4">
+          <video src="./Project/BMW/VIDEO.mp4" muted loop playsinline autoplay></video>
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">BMW M3 CS <span class="meta-sub">Launch Film</span></h2>
+          <a class="meta-link" href="https://bmwm3cs.netlify.app" target="_blank" rel="noopener">Live Demo ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="video" data-project="carscrubz">
+        <div class="frame" data-lb="video" data-src="./Project/Carscrubz/VIDEO.mp4">
+          <video src="./Project/Carscrubz/VIDEO.mp4" muted loop playsinline autoplay></video>
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">CarScrubz <span class="meta-sub">Walkthrough Video</span></h2>
+          <a class="meta-link" href="https://carscrubz.netlify.app" target="_blank" rel="noopener">Live Demo ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="video" data-project="farmiq">
+        <div class="frame" data-lb="video" data-src="./Project/FarmIQ/Video.mp4">
+          <video src="./Project/FarmIQ/Video.mp4" muted loop playsinline autoplay></video>
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">FarmIQ <span class="meta-sub">SIH 2024 Film</span></h2>
+          <a class="meta-link" href="https://farmiq.netlify.app/" target="_blank" rel="noopener">Live Demo ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="thumbnail" data-project="bmw">
+        <div class="frame" data-lb="image" data-src="./Project/BMW/IMG1.png">
+          <img src="./Project/BMW/IMG1.png" alt="BMW M3 CS Hero" loading="lazy">
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">BMW M3 CS — Hero <span class="meta-sub">Thumbnail</span></h2>
+          <a class="meta-link" href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git" target="_blank" rel="noopener">Repository ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="thumbnail" data-project="bmw">
+        <div class="frame" data-lb="image" data-src="./Project/BMW/IMG3.png">
+          <img src="./Project/BMW/IMG3.png" alt="BMW M3 CS Specs" loading="lazy">
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">BMW M3 CS — Specs <span class="meta-sub">Thumbnail</span></h2>
+          <a class="meta-link" href="https://bmwm3cs.netlify.app" target="_blank" rel="noopener">Live Demo ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="thumbnail" data-project="carscrubz">
+        <div class="frame" data-lb="image" data-src="./Project/Carscrubz/IMG1.png">
+          <img src="./Project/Carscrubz/IMG1.png" alt="CarScrubz Landing" loading="lazy">
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">CarScrubz — Landing <span class="meta-sub">Thumbnail</span></h2>
+          <a class="meta-link" href="https://github.com/arvindvadivelu/Carscrubz-Website.git" target="_blank" rel="noopener">Repository ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="thumbnail" data-project="carscrubz">
+        <div class="frame" data-lb="image" data-src="./Project/Carscrubz/IMG3.png">
+          <img src="./Project/Carscrubz/IMG3.png" alt="CarScrubz Packages" loading="lazy">
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">CarScrubz — Packages <span class="meta-sub">Thumbnail</span></h2>
+          <a class="meta-link" href="https://carscrubz.netlify.app" target="_blank" rel="noopener">Live Demo ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="thumbnail" data-project="farmiq">
+        <div class="frame" data-lb="image" data-src="./Project/FarmIQ/IMG1.png">
+          <img src="./Project/FarmIQ/IMG1.png" alt="FarmIQ Overview" loading="lazy">
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">FarmIQ — Overview <span class="meta-sub">Thumbnail</span></h2>
+          <a class="meta-link" href="https://github.com/arvindvadivelu/FarmIQ-Official.git" target="_blank" rel="noopener">Repository ↗</a>
+        </div>
+      </article>
+
+      <article class="item" data-type="thumbnail" data-project="farmiq">
+        <div class="frame" data-lb="image" data-src="./Project/FarmIQ/IMG2.png">
+          <img src="./Project/FarmIQ/IMG2.png" alt="FarmIQ Dashboard" loading="lazy">
+        </div>
+        <div class="meta">
+          <h2 class="meta-title">FarmIQ — Dashboard <span class="meta-sub">Thumbnail</span></h2>
+          <a class="meta-link" href="https://farmiq.netlify.app/" target="_blank" rel="noopener">Live Demo ↗</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="paper-band">
+    <div class="wrap foot">
+      <p class="foot-title">Ready to scale? Let's talk.</p>
+      <a class="foot-mail" href="mailto:varvind2004@gmail.com">varvind2004@gmail.com</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lb-box">
+      <button class="lb-close" id="lb-close" type="button">Close ✕</button>
+      <div id="lb-content"></div>
+    </div>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('#gallery .item');
+    const countLabel = document.getElementById('count-label');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const f = btn.dataset.filter;
+        let visible = 0;
+        items.forEach((item) => {
+          const match = f === 'all' || item.dataset.type === f || item.dataset.project === f;
+          item.hidden = !match;
+          if (match) visible++;
+        });
+        countLabel.textContent = `${visible} ${visible === 1 ? 'work' : 'works'}`;
+      });
+    });
+
+    const lb = document.getElementById('lightbox');
+    const lbContent = document.getElementById('lb-content');
+    const closeLb = () => { lb.hidden = true; lbContent.innerHTML = ''; };
+
+    document.querySelectorAll('[data-lb]').forEach((el) => {
+      el.addEventListener('click', () => {
+        lbContent.innerHTML = el.dataset.lb === 'video'
+          ? `<video src="${el.dataset.src}" controls autoplay playsinline></video>`
+          : `<img src="${el.dataset.src}" alt="Preview">`;
+        lb.hidden = false;
+      });
+    });
+
+    document.getElementById('lb-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', (e) => { if (e.target === lightbox) closeLb(); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lightbox.hidden) closeLb(); });
+  </script>
+</body>
+</html>
