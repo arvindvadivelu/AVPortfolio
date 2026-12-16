@@ -3367,6 +3367,45 @@
         grid-template-columns: 1fr;
       }
     }
+    .nav a {
+      position: relative;
+      transition: color .2s var(--ease-out);
+    }
+
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .25s var(--ease-out);
+    }
+
+    .nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .button {
+      transition: transform var(--t-press) var(--ease-out), box-shadow .25s var(--ease-out), background-color var(--t-hover) var(--ease-out), color var(--t-hover) var(--ease-out);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, .14);
+    }
+
+    .tc-window[data-astro-cid-nscwc3n2],
+    .frame[data-astro-cid-uad6xrpm] {
+      box-shadow: 0 28px 64px rgba(0, 0, 0, .45), 0 0 0 1px rgba(255, 255, 255, .08);
+    }
+
+    .entry[data-astro-cid-wbvzyo52]:hover .entry-name > span {
+      transform: translateX(.375rem);
+    }
   </style>
 </head>
 
