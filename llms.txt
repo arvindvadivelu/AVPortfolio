@@ -1,0 +1,28 @@
+# Arvind Vadivelu — Full Stack Developer & Aspiring Project Manager
+
+> Portfolio of Arvind Vadivelu, a Full Stack Developer and Aspiring Project Manager based in Chennai, India, specializing in Java, Spring Boot, MERN Stack, Python, and Micro SaaS products.
+
+## Core Identity
+- **Name**: Arvind Vadivelu
+- **Location**: Chennai, Tamil Nadu, India
+- **Website**: https://arvind-works.netlify.app/
+- **Gallery**: https://arvind-works.netlify.app/Gallery.html
+- **GitHub**: https://github.com/Arvindvadivelu
+- **LinkedIn**: https://www.linkedin.com/in/arvindvadivelu
+- **Email**: varvind2004@gmail.com
+
+## Selected Projects
+- **FarmIQ**: AI-powered agriculture intelligence platform built for Smart India Hackathon 2024. Tech: HTML, CSS, JavaScript, Python, SQL. Live: https://farmiq.netlify.app/
+- **CarScrubz**: Responsive car washing and detailing service website. Tech: HTML, CSS, JavaScript. Live: https://carscrubz.netlify.app
+- **BMW M3 CS**: Zero-dependency automotive launch showcase. Tech: HTML, CSS, JavaScript. Live: https://bmwm3cs.netlify.app
+
+## Internships
+- **Cognizant Technology Solutions** — Programmer Analyst Trainee (Mar 2026 – Jun 2026): Python, PySpark, SQL, AWS, SDLC.
+- **VCodez Private Limited** — ML Engineer Intern (Jun 2025 – Aug 2025): Python, Flask, Streamlit, Machine Learning, SQL.
+- **Leiten Technologies** — Full Stack Developer Intern (Jun 2025 – Jul 2025): React, .NET, SQL, Postman API.
+- **Tata Communications Ltd.** — Software Engineer Intern (Dec 2024 – Jan 2025): Angular, Spring Boot, Jenkins, AWS, MongoDB.
+
+## Honors
+- **IEEE ICCI 2026**: Contemporary Computing Innovations Conference — Predictive Caching for PIB Articles (6 Feb 2026).
+- **1st Prize · COGNEBULA '25**: Prompt Craft winner at Velammal Engineering College (15 Feb 2025).
+- **IIC Regional Meet 2025**: Volunteer Leadership at St. Joseph's Institute of Technology (MoE & AICTE, 28 Nov 2025).
