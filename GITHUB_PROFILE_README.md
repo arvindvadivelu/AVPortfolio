@@ -26,7 +26,9 @@
 </p>
 
 <p align="center">
-  <video src="./Project/FounderOS/Founder%20OS%20Promo.mp4" controls muted loop playsinline width="100%"></video>
+  <a href="https://github.com/arvindvadivelu/FounderOS.git">
+    <img src="./Project/FounderOS/FounderOS.gif" alt="FounderOS" width="100%" />
+  </a>
 </p>
 
 ---
@@ -39,19 +41,19 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <a href="https://farmiq.netlify.app/"><img src="./Project/FarmIQ/IMG1.png" alt="FarmIQ" width="100%" /></a><br />
+      <a href="https://farmiq.netlify.app/"><img src="./Project/FarmIQ/FarmIQ.gif" alt="FarmIQ" width="100%" /></a><br />
       <strong>FarmIQ</strong><br />
       <sub>AI agriculture intelligence (SIH 2024).</sub><br />
       <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/FarmIQ-Official.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="https://carscrubz.netlify.app"><img src="./Project/Carscrubz/IMG1.png" alt="CarScrubz" width="100%" /></a><br />
+      <a href="https://carscrubz.netlify.app"><img src="./Project/Carscrubz/Carscrubz.gif" alt="CarScrubz" width="100%" /></a><br />
       <strong>CarScrubz</strong><br />
       <sub>Responsive detailing &amp; booking UI.</sub><br />
       <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/Carscrubz-Website.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="https://bmwm3cs.netlify.app"><img src="./Project/BMW/IMG1.png" alt="BMW M3 CS" width="100%" /></a><br />
+      <a href="https://bmwm3cs.netlify.app"><img src="./Project/BMW/BMW.gif" alt="BMW M3 CS" width="100%" /></a><br />
       <strong>BMW M3 CS</strong><br />
       <sub>Zero-dependency automotive showcase.</sub><br />
       <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git">Repo &rsaquo;</a></sub>
