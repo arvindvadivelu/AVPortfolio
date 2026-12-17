@@ -26,9 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arvindvadivelu/FounderOS.git">
-    <img src="./assests/1.png" alt="FounderOS" width="100%" />
-  </a>
+  <video src="./Project/FounderOS/Founder%20OS%20Promo.mp4" controls muted loop playsinline width="100%"></video>
 </p>
 
 ---
