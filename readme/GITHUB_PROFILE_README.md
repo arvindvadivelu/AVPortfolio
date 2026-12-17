@@ -1,12 +1,5 @@
 <p align="center">
-  <img src="./readme/github-hero.svg" alt="Arvind Vadivelu" width="100%" />
-</p>
-
-<h2 align="center">Arvind Vadivelu</h2>
-
-<p align="center">
-  Full Stack Developer &amp; Aspiring Project Manager.<br />
-  <sub>Designing and shipping local-first AI tools, Micro SaaS, and web experiences from 0 to 1.</sub>
+  <img src="./github-hero.svg" alt="Arvind Vadivelu" width="100%" />
 </p>
 
 <p align="center">
@@ -26,7 +19,7 @@
 </p>
 
 <p align="center">
-  <video src="./readme/Founder%20OS%20Promo.mp4" controls muted loop playsinline width="100%"></video>
+  <video src="./Founder%20OS%20Promo.mp4" controls muted loop playsinline width="100%"></video>
 </p>
 
 ---
@@ -39,19 +32,19 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <video src="./readme/FarmIQ-Video.mp4" controls muted loop playsinline width="100%"></video><br />
+      <video src="./FarmIQ-Video.mp4" controls muted loop playsinline width="100%"></video><br />
       <strong>FarmIQ</strong><br />
       <sub>AI agriculture intelligence (SIH 2024).</sub><br />
       <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/FarmIQ-Official.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <video src="./readme/Carscrubz-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
+      <video src="./Carscrubz-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
       <strong>CarScrubz</strong><br />
       <sub>Responsive detailing &amp; booking UI.</sub><br />
       <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/Carscrubz-Website.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <video src="./readme/BMW-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
+      <video src="./BMW-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
       <strong>BMW M3 CS</strong><br />
       <sub>Zero-dependency automotive showcase.</sub><br />
       <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git">Repo &rsaquo;</a></sub>
@@ -69,13 +62,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./readme/Cognizant_Intern.jpg" alt="Cognizant" width="400" height="240" /><br />
+      <img src="./Cognizant_Intern.jpg" alt="Cognizant" width="400" height="240" /><br />
       <strong>Cognizant Technology Solutions</strong><br />
       <sub>Programmer Analyst Trainee &middot; Mar 2026 &ndash; Jun 2026</sub><br />
       <sub>Python &middot; PySpark &middot; SQL &middot; AWS &middot; SDLC</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./readme/Vcodez.jpeg" alt="VCodez" width="400" height="240" /><br />
+      <img src="./Vcodez.jpeg" alt="VCodez" width="400" height="240" /><br />
       <strong>VCodez Private Limited</strong><br />
       <sub>ML Engineer Intern &middot; Jun 2025 &ndash; Aug 2025</sub><br />
       <sub>Python &middot; Flask &middot; Streamlit &middot; Machine Learning &middot; SQL</sub>
@@ -83,13 +76,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./readme/leiten_intern.jpg" alt="Leiten Technologies" width="400" height="240" /><br />
+      <img src="./leiten_intern.jpg" alt="Leiten Technologies" width="400" height="240" /><br />
       <strong>Leiten Technologies</strong><br />
       <sub>Full Stack Developer Intern &middot; Jun 2025 &ndash; Jul 2025</sub><br />
       <sub>React &middot; .NET &middot; SQL &middot; Postman API</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./readme/tata_intern.jpg" alt="Tata Communications" width="400" height="240" /><br />
+      <img src="./tata_intern.jpg" alt="Tata Communications" width="400" height="240" /><br />
       <strong>Tata Communications Ltd.</strong><br />
       <sub>Software Engineer Intern &middot; Dec 2024 &ndash; Jan 2025</sub><br />
       <sub>Angular &middot; Spring Boot &middot; Jenkins &middot; AWS &middot; MongoDB</sub>
@@ -107,17 +100,17 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <img src="./readme/icci-2026.png" alt="IEEE ICCI 2026" width="100%" /><br />
+      <img src="./icci-2026.png" alt="IEEE ICCI 2026" width="100%" /><br />
       <strong>IEEE ICCI 2026</strong><br />
       <sub>Predictive Caching for PIB Articles &middot; Feb 2026</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./readme/cognebula-25.JPG" alt="COGNEBULA 25" width="100%" /><br />
+      <img src="./cognebula-25.JPG" alt="COGNEBULA 25" width="100%" /><br />
       <strong>1st Prize &middot; COGNEBULA '25</strong><br />
       <sub>Prompt Craft Winner &middot; Feb 2025</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="./readme/iic-2025.jpg" alt="IIC Regional Meet 2025" width="100%" /><br />
+      <img src="./iic-2025.jpg" alt="IIC Regional Meet 2025" width="100%" /><br />
       <strong>IIC Regional Meet 2025</strong><br />
       <sub>Volunteer Leadership &middot; MoE &amp; AICTE &middot; Nov 2025</sub>
     </td>
