@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" fill="none">
+  <rect width="880" height="390" rx="14" fill="#0d0e11" stroke="#26272b" stroke-width="1.5"/>
+
+  <!-- Window bar (fades in at 1.4s) -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.5s" fill="freeze" />
+    <rect x="0.75" y="0.75" width="878.5" height="36" rx="13.25" fill="#141519"/>
+    <rect x="0.75" y="24" width="878.5" height="13" fill="#141519"/>
+    <line x1="0" y1="37" x2="880" y2="37" stroke="#232429" stroke-width="1"/>
+    <circle cx="22" cy="18.5" r="5.5" fill="#3a3b40"/>
+    <circle cx="40" cy="18.5" r="5.5" fill="#3a3b40"/>
+    <circle cx="58" cy="18.5" r="5.5" fill="#3a3b40"/>
+    <text x="440" y="22.5" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">~/Arvindvadivelu</text>
+  </g>
+
+  <!-- Inner terminal frame + divider (fades in at 1.6s) -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.6s" fill="freeze" />
+    <rect x="20" y="54" width="840" height="248" rx="8" fill="#0d0e11" stroke="#27272a" stroke-width="1"/>
+    <rect x="34" y="46" width="128" height="16" fill="#0d0e11"/>
+    <text x="42" y="58" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Arvindvadivelu</text>
+    <line x1="335" y1="72" x2="335" y2="284" stroke="#27272a" stroke-width="1"/>
+  </g>
+
+  <!-- Phase 1 & 2: AV Logo reveals at center (440, 180) then slides left to (175, 180) -->
+  <g transform="translate(440, 180)">
+    <animateTransform attributeName="transform" type="translate" from="440 180" to="175 180" begin="1.3s" dur="0.8s" calcMode="spline" keySplines="0.22 1 0.36 1" fill="freeze" />
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.1s" dur="0.7s" fill="freeze" />
+      <!-- Connected geometric AV monogram -->
+      <path d="M-48 42 L-16 -42 L-2 -42 L16 14 L34 -42 L48 -42 L16 42 L2 42 L-16 -14 L-34 42 Z" fill="#ededed"/>
+      <rect x="-26" y="8" width="32" height="10" fill="#ededed"/>
+    </g>
+  </g>
+
+  <!-- Left column name & location (fades in after logo lands) -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.5s" fill="freeze" />
+    <text x="175" y="92" text-anchor="middle" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">Arvind Vadivelu</text>
+    <text x="175" y="274" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Chennai, India</text>
+  </g>
+
+  <!-- Phase 3: Sequential Typing Animations -->
+  <defs>
+    <clipPath id="c1"><rect x="362" y="72" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="2.2s" dur="0.35s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c2"><rect x="362" y="94" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="2.55s" dur="0.6s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c3"><rect x="362" y="114" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="3.15s" dur="0.6s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c4"><rect x="362" y="158" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="3.75s" dur="0.35s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c5"><rect x="362" y="180" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="4.1s" dur="0.6s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c6"><rect x="362" y="216" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="4.7s" dur="0.35s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c7"><rect x="362" y="238" width="0" height="22"><animate attributeName="width" from="0" to="480" begin="5.05s" dur="0.6s" fill="freeze" /></rect></clipPath>
+    <clipPath id="typeClip">
+      <rect x="72" y="320" width="0" height="26">
+        <animate attributeName="width" values="0;420;420" keyTimes="0;0.5;1" begin="5.7s" dur="2.0s" fill="freeze" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <text x="362" y="88" clip-path="url(#c1)" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">About</text>
+  <text x="362" y="110" clip-path="url(#c2)" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Full Stack Developer &amp; Aspiring Project Manager.</text>
+  <text x="362" y="130" clip-path="url(#c3)" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Builds local-first AI tools &amp; Micro SaaS products.</text>
+
+  <line x1="362" y1="150" x2="836" y2="150" stroke="#232429" stroke-width="1" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="3.6s" dur="0.3s" fill="freeze" />
+  </line>
+
+  <text x="362" y="174" clip-path="url(#c4)" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">Stack</text>
+  <text x="362" y="196" clip-path="url(#c5)" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Java · Spring Boot · React · Python · AWS · SQL</text>
+
+  <text x="362" y="232" clip-path="url(#c6)" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">Elsewhere</text>
+  <text x="362" y="254" clip-path="url(#c7)" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">arvind-works.netlify.app · varvind2004@gmail.com</text>
+
+  <!-- Bottom command bar (fades in at 1.8s) -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.5s" fill="freeze" />
+    <rect x="20" y="314" width="840" height="40" rx="8" fill="#0d0e11" stroke="#27272a" stroke-width="1"/>
+    <text x="38" y="339" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">&gt;</text>
+    <rect x="56" y="325" width="8" height="17" fill="#e4e4e7">
+      <animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite" />
+    </rect>
+    <text x="72" y="339" clip-path="url(#typeClip)" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Try "launch FounderOS autonomous AI workspace"</text>
+    <text x="34" y="376" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">? for shortcuts</text>
+  </g>
+</svg>
