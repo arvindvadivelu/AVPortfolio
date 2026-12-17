@@ -3,13 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://arvind-works.netlify.app/">Portfolio &rsaquo;</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://arvind-works.netlify.app/Gallery.html">Visual Archive &rsaquo;</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/arvindvadivelu">LinkedIn &rsaquo;</a> &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://arvind-works.netlify.app/">Portfolio &rsaquo;</a> &nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;
+  <a href="https://arvind-works.netlify.app/Gallery.html">Visual Archive &rsaquo;</a> &nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arvindvadivelu">LinkedIn &rsaquo;</a> &nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;
   <a href="mailto:varvind2004@gmail.com">Email &rsaquo;</a>
 </p>
 
+<br />
+
 ---
+
+<br />
 
 <p align="center">
   <sub>FEATURED RELEASE</sub><br />
@@ -22,12 +26,18 @@
   <video src="./Founder%20OS%20Promo.mp4" controls muted loop playsinline width="100%"></video>
 </p>
 
+<br />
+
 ---
+
+<br />
 
 <p align="center">
   <sub>SELECTED WORKS</sub><br />
   <strong>Built for Speed &amp; Clarity.</strong>
 </p>
+
+<br />
 
 <table>
   <tr>
@@ -35,29 +45,35 @@
       <video src="./FarmIQ-Video.mp4" controls muted loop playsinline width="100%"></video><br />
       <strong>FarmIQ</strong><br />
       <sub>AI agriculture intelligence (SIH 2024).</sub><br />
-      <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/FarmIQ-Official.git">Repo &rsaquo;</a></sub>
+      <sub><a href="https://farmiq.netlify.app/">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/FarmIQ-Official.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <video src="./Carscrubz-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
       <strong>CarScrubz</strong><br />
       <sub>Responsive detailing &amp; booking UI.</sub><br />
-      <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/Carscrubz-Website.git">Repo &rsaquo;</a></sub>
+      <sub><a href="https://carscrubz.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/Carscrubz-Website.git">Repo &rsaquo;</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <video src="./BMW-VIDEO.mp4" controls muted loop playsinline width="100%"></video><br />
       <strong>BMW M3 CS</strong><br />
       <sub>Zero-dependency automotive showcase.</sub><br />
-      <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a> &middot; <a href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git">Repo &rsaquo;</a></sub>
+      <sub><a href="https://bmwm3cs.netlify.app">Live &rsaquo;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/arvindvadivelu/BMW-M3-CS-Website.git">Repo &rsaquo;</a></sub>
     </td>
   </tr>
 </table>
 
+<br />
+
 ---
+
+<br />
 
 <p align="center">
   <sub>EXPERIENCE</sub><br />
   <strong>Career Trajectory.</strong>
 </p>
+
+<br />
 
 <table>
   <tr>
@@ -90,12 +106,18 @@
   </tr>
 </table>
 
+<br />
+
 ---
+
+<br />
 
 <p align="center">
   <sub>RECOGNITION</sub><br />
   <strong>Honors &amp; Impact.</strong>
 </p>
+
+<br />
 
 <table>
   <tr>
@@ -116,6 +138,8 @@
     </td>
   </tr>
 </table>
+
+<br />
 
 ---
 
