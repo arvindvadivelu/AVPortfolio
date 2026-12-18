@@ -35,6 +35,20 @@
 
 <br />
 
+<p align="center">
+  <sub>FEATURED PROJECT</sub>
+</p>
+<h2 align="center">Outcome-Indexed-AI-Spend-Router</h2>
+<p align="center">
+  Outcome-indexed LLM gateway optimizing AI spend, latency, and conversions with TypeScript, Python, and Next.js.
+</p>
+
+<p align="center">
+  <video src="./Outcome-Router-SaaS-Explainer-4K.mp4" controls muted loop playsinline width="100%"></video>
+</p>
+
+<br />
+
 ---
 
 <br />
