@@ -1,3 +1,8 @@
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+  body, table, p, h1, h2, h3, h4, sub, a { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+</style>
+
 <p align="center">
   <img src="./github-hero.svg" alt="Arvind Vadivelu" width="100%" />
 </p>
@@ -16,10 +21,12 @@
 <br />
 
 <p align="center">
-  <sub>FEATURED RELEASE</sub><br />
-  <strong>FounderOS</strong><br />
-  <sub>The local-first, autonomous AI operating system for solo founders and high-velocity startups.</sub><br />
-  <sub><a href="https://github.com/arvindvadivelu/FounderOS.git">Explore Repository &rsaquo;</a></sub>
+  <sub>FEATURED RELEASE</sub>
+</p>
+<h2 align="center">FounderOS</h2>
+<p align="center">
+  The local-first, autonomous AI operating system for solo founders and high-velocity startups.<br />
+  <a href="https://github.com/arvindvadivelu/FounderOS.git">Explore Repository &rsaquo;</a>
 </p>
 
 <p align="center">
@@ -33,9 +40,9 @@
 <br />
 
 <p align="center">
-  <sub>SELECTED WORKS</sub><br />
-  <strong>Built for Speed &amp; Clarity.</strong>
+  <sub>SELECTED WORKS</sub>
 </p>
+<h2 align="center">Built for Speed &amp; Clarity.</h2>
 
 <br />
 
@@ -69,36 +76,36 @@
 <br />
 
 <p align="center">
-  <sub>EXPERIENCE</sub><br />
-  <strong>Career Trajectory.</strong>
+  <sub>EXPERIENCE</sub>
 </p>
+<h2 align="center">Career Trajectory.</h2>
 
 <br />
 
-<table>
+<table align="center">
   <tr>
-    <td width="50%" valign="top">
-      <img src="./Cognizant_Intern.jpg" alt="Cognizant" width="400" height="240" /><br />
+    <td width="50%" valign="top" align="center">
+      <img src="./Cognizant_Intern.jpg" alt="Cognizant" width="420" height="250" /><br />
       <strong>Cognizant Technology Solutions</strong><br />
       <sub>Programmer Analyst Trainee &middot; Mar 2026 &ndash; Jun 2026</sub><br />
       <sub>Python &middot; PySpark &middot; SQL &middot; AWS &middot; SDLC</sub>
     </td>
-    <td width="50%" valign="top">
-      <img src="./Vcodez.jpeg" alt="VCodez" width="400" height="240" /><br />
+    <td width="50%" valign="top" align="center">
+      <img src="./Vcodez.jpeg" alt="VCodez" width="420" height="250" /><br />
       <strong>VCodez Private Limited</strong><br />
       <sub>ML Engineer Intern &middot; Jun 2025 &ndash; Aug 2025</sub><br />
       <sub>Python &middot; Flask &middot; Streamlit &middot; Machine Learning &middot; SQL</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="./leiten_intern.jpg" alt="Leiten Technologies" width="400" height="240" /><br />
+    <td width="50%" valign="top" align="center">
+      <img src="./leiten_intern.jpg" alt="Leiten Technologies" width="420" height="250" /><br />
       <strong>Leiten Technologies</strong><br />
       <sub>Full Stack Developer Intern &middot; Jun 2025 &ndash; Jul 2025</sub><br />
       <sub>React &middot; .NET &middot; SQL &middot; Postman API</sub>
     </td>
-    <td width="50%" valign="top">
-      <img src="./tata_intern.jpg" alt="Tata Communications" width="400" height="240" /><br />
+    <td width="50%" valign="top" align="center">
+      <img src="./tata_intern.jpg" alt="Tata Communications" width="420" height="250" /><br />
       <strong>Tata Communications Ltd.</strong><br />
       <sub>Software Engineer Intern &middot; Dec 2024 &ndash; Jan 2025</sub><br />
       <sub>Angular &middot; Spring Boot &middot; Jenkins &middot; AWS &middot; MongoDB</sub>
@@ -113,9 +120,9 @@
 <br />
 
 <p align="center">
-  <sub>RECOGNITION</sub><br />
-  <strong>Honors &amp; Impact.</strong>
+  <sub>RECOGNITION</sub>
 </p>
+<h2 align="center">Honors &amp; Impact.</h2>
 
 <br />
 
