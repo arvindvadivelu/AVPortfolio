@@ -3434,6 +3434,27 @@
     .cell:hover .honor-img {
       transform: scale(1.02);
     }
+    .more[data-astro-cid-uad6xrpm] {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .tall[data-astro-cid-uad6xrpm] .frame[data-astro-cid-uad6xrpm],
+    .wide[data-astro-cid-uad6xrpm] .frame[data-astro-cid-uad6xrpm] {
+      aspect-ratio: 16 / 9;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, .08);
+    }
+
+    @media (width <= 768px) {
+      .more[data-astro-cid-uad6xrpm] {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .tall[data-astro-cid-uad6xrpm] {
+        width: 100%;
+      }
+    }
   </style>
 </head>
 
